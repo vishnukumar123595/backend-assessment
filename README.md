@@ -1,3 +1,4 @@
+This repository is the complete submission for the backend assessment.
 This project implements an end-to-end backend data ingestion pipeline using Flask, FastAPI, PostgreSQL, and Docker Compose.
 
 It consists of three services:
